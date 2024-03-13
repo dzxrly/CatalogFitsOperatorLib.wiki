@@ -14,6 +14,6 @@
 
 ## 内置方法说明
 
-- [catalog_utils.py](https://github.com/dzxrly/CatalogFitsOperatorLib/wiki/docs/catalog_utils.md)
+- [catalog_utils.py](https://github.com/dzxrly/CatalogFitsOperatorLib/wiki/catalog_utils.py)
 
-- [fits_operator.py](https://github.com/dzxrly/CatalogFitsOperatorLib/wiki/docs/fits_operator.md)
+- [fits_operator.py](https://github.com/dzxrly/CatalogFitsOperatorLib/wiki/fits_operator.py)
