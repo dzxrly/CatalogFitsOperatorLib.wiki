@@ -17,3 +17,13 @@
 - [catalog_utils.py](https://github.com/dzxrly/CatalogFitsOperatorLib/wiki/catalog_utils.py)
 
 - [fits_operator.py](https://github.com/dzxrly/CatalogFitsOperatorLib/wiki/fits_operator.py)
+
+---
+
+<div align="center">
+
+![GitHub License](https://img.shields.io/github/license/dzxrly/CatalogFitsOperatorLib?style=for-the-badge)
+
+Made by EggTargaryen
+
+</div>
